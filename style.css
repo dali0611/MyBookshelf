@@ -494,6 +494,35 @@ main p {
 
 #entrarBiblioteca:hover {
     background: #654D39;
+    
+/* Sección informativa de MyBookshelf */
+.seo-descripcion {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: #F7F2EA;
+    border: 1px solid #E8DED0;
+    border-radius: 18px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.seo-descripcion h2 {
+    color: #80664F;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.seo-descripcion h3 {
+    color: #80664F;
+    margin-top: 28px;
+}
+
+.seo-descripcion p {
+    color: #6D6258;
+    font-size: 15px;
+}
+
 }
 .frase-literaria {
     margin: 25px auto;
